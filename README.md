@@ -1,30 +1,47 @@
-*Facial Recognition System*
+<div style="text-align:center; margin-bottom: 30px;">
+    <h1 style="font-size: 34px; margin-bottom: 10px;">Facial Recognition System</h1>
+    <p style="font-size: 18px; color: #555; margin: 0;">
+         Face recognition setup using Python and OpenCV.
+    </p>
+</div>
 
-This project is a basic facial recognition setup that uses Python, OpenCV, and Haarcascade classifiers. The main purpose is to detect faces (and optionally eyes) from images or webcam input and run a recognition model on them. The project also includes a small HTML page for displaying results or running a simple interface.
+<h2 style="margin-top:40px;">About the Project</h2>
+<p style="line-height:1.6; font-size:16px;">
+    This project uses OpenCV’s Haarcascade classifiers along with a simple face recognition model.
+    It can detect faces, recognise them from trained data, and also includes a small HTML file to run a basic interface.
+</p>
 
+<h2 style="margin-top:30px;">Features</h2>
+<ul style="line-height:1.7; font-size:16px;">
+    <li>Face detection using Haarcascade</li>
+    <li>Recognition model included in separate file</li>
+    <li>Simple testing script for quick checks</li>
+    <li>Small browser interface for demonstration</li>
+</ul>
 
-*What the Project Does*
+<h2 style="margin-top:30px;">Tech Used</h2>
+<ul style="line-height:1.7; font-size:16px;">
+    <li>Python</li>
+    <li>OpenCV</li>
+    <li>NumPy</li>
+    <li>HTML (for interface)</li>
+</ul>
 
-- Detects faces (and eyes if needed) using Haarcascade classifiers
-
-- Runs a recognition model on the detected face
-
-- Can be tested either through Python scripts or through a basic HTML interface
-
-- Useful as a starting point for anyone trying to understand how OpenCV-based facial recognition works.
-
-
+<h2 style="margin-top:30px;">Project Structure</h2>
+<pre style="background:#f6f6f6; padding:15px; border-radius:8px; font-size:15px;">
 Facial-Recognition-system/
 │
-├── demo_files/            # Extra files used for demo.py
-├── dta_files/             # Dataset or related files
-├── haarcascade_eye_files/ # Haarcascade classifiers
-├── main_files/            # Assets used by main.py or main.html
-├── util_files/            # Utility-related files
+├── demo_files/
+├── dta_files/
+├── haarcascade_eye_files/
+├── main_files/
+├── util_files/
 │
-├── demo.py                # Script for testing the system
-├── haarcascade_eye.xml    # Eye detection classifier
-├── main.html              # Simple frontend page
-├── main.py                # Main recognition script
-├── model.py               # Model loading or training script
-└── utils.py               # Helper functions
+├── demo.py
+├── haarcascade_eye.xml
+├── main.html
+├── main.py
+├── model.py
+└── utils.py
+</pre>
+
